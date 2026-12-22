@@ -1,6 +1,87 @@
 {
   "issues": [
     {
+      "id": "2026-12-23",
+      "number": 161,
+      "date": "2026-12-23",
+      "articles": [
+        {
+          "category": "money",
+          "title": "NISAの2026年枠で「オルカン」を買うなら、注文期限は今日12月23日　年内に受け渡しが終わらない注文は今年の枠に入らない",
+          "sourceDate": "2026-12-21",
+          "effectiveDate": "2026-12-23",
+          "flash": [
+            "NISAの2026年の投資枠を使うには、注文するだけでなく、年内に金融商品の受け渡しが間に合う必要がある",
+            "日経によると、投資信託「eMAXIS Slim 全世界株式（オール・カントリー）」、通称オルカンの年内の注文期限は12月23日",
+            "専門家からは「万一に備える預貯金を持たずに投資を増やすのは避けるのが無難」との声も出ている"
+          ],
+          "comment": "私は、枠が余っているという理由だけの駆け込みは勧めない。使い残した年間の枠は翌年に繰り越せないが、生涯で使える1800万円の枠が減るわけではなく、来年また使えるからだ。買うと決めている人は、今日のうちに証券会社の注文画面で「受渡日」が12月30日までに入っているかを確かめてほしい。受け渡しまでの日数は投信ごとに違い、締切の時刻も会社ごとに違う。迷っている人は、生活費の半年分が預金に残るかを先に計算し、残らないなら見送る。それも立派な判断だ。",
+          "sources": [
+            {
+              "title": "日本経済新聞：オルカン、年内注文期限は　「NISA貧乏」リスクに注意",
+              "url": "https://www.nikkei.com/article/DGXZQOUB212JO0R21C26A2000000/"
+            },
+            {
+              "title": "日本経済新聞：NISAの投信運用、年内の注文期限は？　オルカンは12月23日",
+              "url": "https://www.nikkei.com/article/DGXZQOUB060R30W6A201C2000000/"
+            }
+          ],
+          "id": "2026-12-23-money",
+          "image": "https://images.pexels.com/photos/7680549/pexels-photo-7680549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        },
+        {
+          "category": "sidehustle",
+          "title": "メルカリの出品をMetaのAI「Muse」に任せられるように　写真や情報を送ると下書きを作成、値段の変更は上下20%以内",
+          "sourceDate": "2026-12-22",
+          "flash": [
+            "メルカリは12月22日、MetaのAIエージェント「Muse」から商品の出品と管理ができるようになったと発表した",
+            "写真や商品の情報を送るとAIが下書きを作り、本人が承認すると出品が完了する。価格・商品名・説明・発送までの日数も変更できる",
+            "価格の変更幅は現在の価格の上下20%以内。写真や配送方法の変更はアプリで行い、出品の削除・コメント・取引メッセージ・評価は対象外"
+          ],
+          "comment": "物販で手が止まるのは、説明文を書く所と値段の見直しだ。そこをAIに渡せるのは大きい。ただ、私なら承認の前に必ず自分の目で読む。傷や型番、付属品をAIが取り違えたまま売れば、責任を負うのは出品した本人だからだ。まずは大掃除で出た不用品を1点だけ出品し、下書きに直しが何カ所要るかを数えてほしい。直しが少なければ点数を増やせばいい。値下げを頼む時は、送料と手数料を引いても利益が残る下限の金額を先に決めておくことだ。",
+          "sources": [
+            {
+              "title": "メルカリ：パーソナルAIエージェント「Muse」で「メルカリ」の商品検索と出品が可能に",
+              "url": "https://about.mercari.com/press/news/articles/20261222_muse/"
+            },
+            {
+              "title": "ITmedia NEWS：メルカリの出品を「Muse」へお願いできるように",
+              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004308/"
+            },
+            {
+              "title": "ケータイ Watch：メルカリ、MetaのAIエージェント「Muse」から出品・管理が可能に",
+              "url": "https://k-tai.watch.impress.co.jp/docs/news/2167031.html"
+            }
+          ],
+          "id": "2026-12-23-sidehustle",
+          "image": "https://images.pexels.com/photos/11911060/pexels-photo-11911060.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        },
+        {
+          "category": "scam",
+          "title": "【警戒】AIに機能を足す「スキル」の偽物が、配布サイトで人気1位に　Windowsに保存したパスワードや暗号資産ウォレットの情報を盗む不正プログラム",
+          "sourceDate": "2026-12-22",
+          "flash": [
+            "「Claude Code」や「Codex」などのAI向けスキルを配る「skills.sh」で、偽スキルが直近24時間の人気ランキングの首位に立っていた。JFrogが12月21日に公表した",
+            "人気の正規スキルと同じ名前を使い、表示上のインストール回数は約6万7300回。回数は水増しされた可能性がある",
+            "運営元のVercelは一部をランキングと検索結果から除外したが、端末に入れたスキルは自動では消えない。セキュリティ検査で不正を見抜けなかった例も多い"
+          ],
+          "comment": "人気順位も検査済みの表示も、安全の証明にはならない。私もAIを毎日使うが、名前と順位だけで選べば同じ罠にかかりうる。偽物を使った詐欺や窃取を避けるには、入れる前に正規の開発元のページから配布元へたどり、公開者名まで一致するかを見ることだ。skills.shから入れた覚えがある人は、今日、配布元のURLをJFrogの一覧と照合してほしい。一致したWindows機はネットから切り離し、別の安全な端末でパスワードを変え、ログイン中の接続を無効にし、APIキーも更新する。",
+          "sources": [
+            {
+              "title": "CNET Japan：「Claude Code」「Codex」の偽スキルが人気1位に　Windowsからパスワード盗む",
+              "url": "https://japan.cnet.com/article/35256802/"
+            },
+            {
+              "title": "JFrog Security Research：skills.shの偽スキルに関する調査結果（英語）",
+              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+            }
+          ],
+          "id": "2026-12-23-scam",
+          "image": "https://images.pexels.com/photos/30885916/pexels-photo-30885916.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        }
+      ]
+    },
+    {
       "id": "2026-12-22",
       "number": 160,
       "date": "2026-12-22",
