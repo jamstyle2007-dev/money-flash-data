@@ -1,6 +1,87 @@
 {
   "issues": [
     {
+      "id": "2026-12-31",
+      "number": 169,
+      "date": "2026-12-31",
+      "articles": [
+        {
+          "category": "money",
+          "title": "明日1月1日から「防衛特別所得税」が始まる、所得税の額に1%を上乗せ　復興税を同時に1%下げるので手取りは当面変わらず、そのかわり復興税は2047年末まで続く",
+          "sourceDate": "2026-12-29",
+          "effectiveDate": "2027-01-01",
+          "flash": [
+            "防衛費の財源として「防衛特別所得税」が1月1日に始まる。控除などを引いて計算した所得税の額に1%を上乗せし、期間は「当分の間」で終わりが決まっていない",
+            "「復興特別所得税」は同時に2.1%から1.1%へ下がる。所得税が年10万円の人なら上乗せは今と同じ計2100円で、給料などから天引きする計算方法も変わらない",
+            "復興特別所得税がかかる期間は2047年12月31日まで延びた。共同通信は、将来的に納税者の負担が増す見通しだと伝えている"
+          ],
+          "comment": "1月の給与明細を見ても気づかない増税です。負担の差が出るのは、復興税が終わるはずだった2038年以降だと私は見ています。株や投資信託の利益にもこの上乗せはかかりますが、NISA口座の利益なら所得税ごとゼロです。長く積み立てる人ほど非課税の枠の価値は上がります。明日から2027年の枠が使えるので、三が日のうちに積立の金額と引き落とし日を一度確かめておきましょう。",
+          "sources": [
+            {
+              "title": "防衛費財源の所得増税1月開始　納付額は当面変わらず（共同通信・Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/de4e1ed7ba9d6e95d0924566b34afff3de02c72b"
+            },
+            {
+              "title": "No.2507 復興特別所得税の源泉徴収（国税庁）",
+              "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2507.htm"
+            },
+            {
+              "title": "個人所得課税の国際比較の注記（財務省）",
+              "url": "https://www.mof.go.jp/tax_policy/summary/income/b02.htm"
+            }
+          ],
+          "id": "2026-12-31-money",
+          "image": "https://images.pexels.com/photos/7680549/pexels-photo-7680549.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        },
+        {
+          "category": "sidehustle",
+          "title": "iPhoneだけでiPhoneアプリの試作ができるように　OpenAIの「Codex」に動作を試せる画面が追加、ChatGPT Plusなどが対象で配信にはMacが必要",
+          "sourceDate": "2026-12-30",
+          "flash": [
+            "OpenAIがAI開発ツール「Codex」のクラウド版に、iPhone・iPad向けアプリのプレビュー機能を追加した。作りたいアプリを文章で説明すると、チャットの横に実際に触れる画面が出る",
+            "対象はCodexのクラウド版を使えるChatGPT Plus・Pro・Businessの利用者。直したい点も文章で伝えられ、動作確認のためにMacの開発環境「Xcode」を用意する必要はない",
+            "試せるのはブラウザーの中だけで、アプリは端末に入らない。端末に入れられる形に仕上げるには、Xcodeを入れたMacが引き続き必要。AndroidやApple Watch向けは対象外"
+          ],
+          "comment": "アプリの副業で最初につまずくのは、作る前の環境の準備です。そこを飛ばして、思いつきを触れる形にできる意味は大きいと私は考えます。ただし試作と販売は別物で、配信にはMacでの仕上げと審査が残ります。Macを買うのは、使いたい人がいると分かってからで十分です。この年末年始に、身近な困りごとを1つだけ文章にして試作し、帰省先で家族に触ってもらい、迷った場所をメモしてみてください。",
+          "sources": [
+            {
+              "title": "OpenAI、iPhoneだけでiPhoneアプリを作って試せる新機能（CNET Japan）",
+              "url": "https://japan.cnet.com/article/35257138/"
+            },
+            {
+              "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone（9to5Mac）",
+              "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+            }
+          ],
+          "id": "2026-12-31-sidehustle",
+          "image": "https://images.pexels.com/photos/31556530/pexels-photo-31556530.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        },
+        {
+          "category": "scam",
+          "title": "【警戒】「AIが暗号資産を自動で運用し、毎日0.5%の利息が付く」　最初は出金できるのに途中で止まり、追加の入金を求められる　消費者庁が7つの手口を公表",
+          "sourceDate": "2026-12-25",
+          "flash": [
+            "消費者庁が12月25日、高い配当をうたう投資の勧誘7件を早期警戒情報として公表した。「AIの自動運用で日利0.5%」は年利にすると182.5%で、元本は一定期間引き出せないと説明される",
+            "知人や親族から誘われ、「人を紹介すれば紹介料が入る」とも言われる。勧誘者に現金を渡す、第三者名義の口座に振り込むといった払い方を求められ、運用の書面は渡されない",
+            "アプリの上では利益が増え続け、しばらくは現金にもできる。その後「運用会社がハッキングを受けた」などの理由で出金が止まり、追加で入金すれば引き出せると言われる"
+          ],
+          "comment": "怖いのは、一度は本当に出金できることです。誘ってくる知人も信じ込んでいるため、悪意が見えません。「近く金融庁に登録する予定」は、今は無登録だと自分で認めているのと同じだと私は受け止めます。親族が集まる正月は、この手の話が広がりやすい時期です。誘われたらその場で払わず、金融庁の登録業者の一覧で社名を調べ、少しでも迷えば消費者ホットライン188に相談してください。出金のための追加入金には応じないことです。",
+          "sources": [
+            {
+              "title": "早期警戒情報　高い配当や利益をうたう投資・出資の勧誘に御注意ください（消費者庁・PDF）",
+              "url": "https://www.caa.go.jp/policies/policy/consumer_policy/measures/assets/consumer_policy_cms102_261225_01.pdf"
+            },
+            {
+              "title": "「AIで暗号資産を自動運用、日利0.5％」　出金できず追加請求も　消費者庁が注意喚起（CNET Japan）",
+              "url": "https://japan.cnet.com/article/35257042/"
+            }
+          ],
+          "id": "2026-12-31-scam",
+          "image": "https://images.pexels.com/photos/30885916/pexels-photo-30885916.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+        }
+      ]
+    },
+    {
       "id": "2026-12-30",
       "number": 168,
       "date": "2026-12-30",
